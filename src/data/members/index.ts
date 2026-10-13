@@ -18,6 +18,7 @@ import tutanescuAndreiIoanPhoto from "./photos/tutanescu-andrei-ioan.jpeg?url"
 import ungureanuPaulPhoto from "./photos/ungureanu-paul.jpeg?url"
 import renteaRobertPhoto from "./photos/rentea-robert.jpeg?url"
 import gealaStefanOctavianPhoto from "./photos/geala-stefan-octavian.jpeg?url"
+import andreiManolachePhoto from "./photos/manolache.jpeg?url"
 import { TeamId } from "../teams/index"
 
 export type Member = {
@@ -79,11 +80,13 @@ export const FACULTY_OPTIONS: Faculty[] = [
 export enum StudyCycle {
   BACHELORS = "Bachelors",
   MASTER = "Master",
+  PHD = "PhD",
 }
 
 export const STUDY_CYCLE_OPTIONS: StudyCycle[] = [
   StudyCycle.BACHELORS,
   StudyCycle.MASTER,
+  StudyCycle.PHD,
 ]
 
 export enum Country {
@@ -706,6 +709,27 @@ export const members = [
       },
     ],
     photoUrl: nicolaAndreiPhoto,
+    isSupervisor: false,
+  },
+  {
+    name: "Andrei MANOLACHE",
+    shortDesc:
+      "Mechatronics Engineer and researcher at the National University of Science and Technology POLITEHNICA Bucharest, with a strong interest in drone technology, autonomous systems, and advanced mechatronic applications.",
+    team: [TeamId.PULSAR],
+    role: [Role.MECHANICAL],
+    university: University.NUST_POLITEHNICA_BUCHAREST,
+    faculty: Faculty.MECHANICAL_AND_MECHATRONICS,
+    studyCycle: StudyCycle.PHD,
+    studyYear: 1,
+    country: Country.ROMANIA,
+    birthdate: "2001-11-13",
+    socialLinks: [
+      {
+        platform: SocialPlatform.LINKEDIN,
+        url: "https://www.linkedin.com/in/andrei-manolache-100675273?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      },
+    ],
+    photoUrl: andreiManolachePhoto,
     isSupervisor: false,
   },
 ] satisfies Member[]
