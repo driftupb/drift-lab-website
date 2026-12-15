@@ -54,7 +54,7 @@ const sponsors: Sponsor[] = [
     id: "campus",
     name: "CAMPUS",
     category: "Academic",
-    logoUrl: "/campus-logo.svg",
+    logoUrl: "/campus-logo-full.svg",
   },
   {
     id: "aft",
