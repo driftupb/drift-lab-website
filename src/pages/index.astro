@@ -9,6 +9,7 @@ import MembersSection from '../components/MembersSection.astro';
 import Footer from '../components/Footer.astro';
 import { sortedMembers } from '../data/members/index';
 import { teamDisplayName } from '../data/teams/index';
+import { recruitmentEnabled } from '../data/recruitment';
 
 const siteUrl = "https://driftlab.ro";
 
@@ -45,7 +46,7 @@ const researchProjectSchema = {
 	<Header />
 	<main>
 		<Hero />
-		<RecruitmentSection />
+		{recruitmentEnabled && <RecruitmentSection />}
 		<TeamsSection />
 		<SponsorsSection />
 		<MembersSection />
